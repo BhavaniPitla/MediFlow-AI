@@ -1,0 +1,7 @@
+<!DOCTYPE html><html><head><title>Dashboard - MediFlow AI</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Dashboard</h1><button onclick="logout()">Logout</button></header>
+<main>
+<h3>Upload PDF</h3><input type="file" id="pdfFile" accept=".pdf"><button onclick="uploadDoc()">Upload</button><p id="uploadMsg"></p>
+<h3>Your Documents</h3><div id="docList"></div>
+<h3>AI Chat</h3><input id="chatQ" placeholder="Ask about your records..."><button onclick="askChat()">Ask</button><div id="chatAns"></div>
+</main><script src="script.js"></script></body></html>
