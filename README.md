@@ -1,1 +1,1 @@
-[[CI](https://github.com/BhavaniPitla/MediFlow-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/BhavaniPitla/MediFlow-AI/actions/workflows/ci.yml)
+[![CI](https://github.com/BhavaniPitla/MediFlow-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/BhavaniPitla/MediFlow-AI/actions/workflows/ci.yml)
